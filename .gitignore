@@ -1,0 +1,10 @@
+target/
+.idea/
+.vscode/
+*.log
+logs/
+crash-reports/
+TestServer/
+Backups/
+tools/
+libs/*.jar
