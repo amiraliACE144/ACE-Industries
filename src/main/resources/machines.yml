@@ -1,0 +1,117 @@
+metadata:
+  version: 3
+machines:
+- id: ACE_ORE_REFINERY
+  name: Ore Refinery
+  category: Raw Resources
+  fallback_head: GEO_MINER
+  energy: 32
+  capacity: 12000
+  speed: 2
+  progress: IRON_INGOT
+- id: ACE_ALLOY_PROCESSOR
+  name: Alloy Processor
+  category: Metals and Alloys
+  fallback_head: ELECTRIC_PRESS
+  energy: 48
+  capacity: 8000
+  speed: 2
+  progress: BLAST_FURNACE
+- id: ACE_COMPONENT_FABRICATOR
+  name: Component Fabricator
+  category: Mechanical Components
+  fallback_head: MOTOR
+  energy: 64
+  capacity: 14000
+  speed: 2
+  progress: PISTON
+- id: ACE_ELECTRONICS_FABRICATOR
+  name: Electronics Fabricator
+  category: Electronics
+  fallback_head: PROGRAMMABLE_ANDROID
+  energy: 80
+  capacity: 16000
+  speed: 2
+  progress: REDSTONE
+- id: ACE_CHEMICAL_PROCESSOR
+  name: Chemical Processor
+  category: Chemistry and Fuels
+  fallback_head: OIL_PUMP
+  energy: 72
+  capacity: 14000
+  speed: 2
+  progress: BLAZE_POWDER
+- id: ACE_ENERGY_FABRICATOR
+  name: Energy Fabricator
+  category: Energy Generation
+  fallback_head: GENERATOR
+  energy: 96
+  capacity: 20000
+  speed: 3
+  progress: LIGHTNING_ROD
+- id: ACE_POWER_ASSEMBLER
+  name: Power Assembler
+  category: Energy Storage and Transmission
+  fallback_head: CAPACITOR_100
+  energy: 88
+  capacity: 18000
+  speed: 2
+  progress: AMETHYST_SHARD
+- id: ACE_TELECOM_FABRICATOR
+  name: Telecom Fabricator
+  category: Internet and Telecommunications
+  fallback_head: GPS_TRANSMITTER
+  energy: 110
+  capacity: 20000
+  speed: 2
+  progress: ENDER_EYE
+- id: ACE_COMPUTER_ASSEMBLER
+  name: Computer Assembler
+  category: Computing and Artificial Intelligence
+  fallback_head: CHEST_TERMINAL
+  energy: 128
+  capacity: 24000
+  speed: 2
+  progress: COMPARATOR
+- id: ACE_MACHINE_ASSEMBLER
+  name: Machine Assembler
+  category: Industrial Machine Modules
+  fallback_head: CRAFTING_MOTOR
+  energy: 128
+  capacity: 24000
+  speed: 2
+  progress: PISTON
+- id: ACE_TOOL_WORKSHOP
+  name: Tool Workshop
+  category: Tools and Logistics
+  fallback_head: ELECTRIC_PRESS
+  energy: 40
+  capacity: 10000
+  speed: 2
+  progress: ANVIL
+- id: ACE_INFINITY_FORGE
+  name: Infinity Forge
+  category: Infinity Technology
+  fallback_head: NUCLEAR_REACTOR
+  energy: 256
+  capacity: 40000
+  speed: 1
+  progress: NETHER_STAR
+- id: ACE_BITCOIN_MINER
+  name: Bitcoin Miner
+  category: Computing and Artificial Intelligence
+  fallback_head: CHEST_TERMINAL
+  energy: 240
+  capacity: 64000
+  speed: 1
+  progress: GOLD_INGOT
+  texture_key: bitcoin-miner
+recycler:
+  id: ACE_COMPONENT_RECYCLER
+  name: Component Recycler
+  category: Industrial Machine Modules
+  fallback_head: TRASH_CAN
+  energy: 16
+  capacity: 8000
+  speed: 2
+  progress: IRON_NUGGET

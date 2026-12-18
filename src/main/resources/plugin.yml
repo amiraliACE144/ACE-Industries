@@ -1,0 +1,49 @@
+name: ACEIndustries
+version: 0.1.0-SNAPSHOT
+author: ACE
+description: ACE Industries - modular industrial Slimefun addon
+main: com.aceindustries.ACEIndustries
+api-version: '1.21'
+depend:
+  - Slimefun
+
+commands:
+  acefreezeriv:
+    description: Gives the Freezer IV test item
+    usage: /acefreezeriv
+    permission: aceindustries.admin
+  acealloyprocessor:
+    description: Gives the Alloy Processor test item
+    usage: /acealloyprocessor
+    permission: aceindustries.admin
+  acewindturbine:
+    description: Gives the Wind Turbine test item
+    usage: /acewindturbine
+    permission: aceindustries.admin
+  acehydroturbine:
+    description: Gives the Hydro Turbine test item
+    usage: /acehydroturbine
+    permission: aceindustries.admin
+  acetelecomantenna:
+    description: Gives the deployable Telecom Antenna test item
+    usage: /acetelecomantenna
+    permission: aceindustries.admin
+  acebitcoinminer:
+    description: Gives the ACE Bitcoin Miner test item
+    usage: /acebitcoinminer
+    permission: aceindustries.admin
+
+  wallet:
+    description: Persistent in-game Bitcoin wallet with unlimited account balance
+    usage: /wallet balance | deposit <amount> bitcoin | withdraw <amount> bitcoin | pay <player> <amount> bitcoin
+    aliases: [walletname, btcwallet]
+    permission: aceindustries.wallet
+
+permissions:
+  aceindustries.admin:
+    description: Allows access to ACE Industries admin test commands
+    default: op
+
+  aceindustries.wallet:
+    description: Allows players to access their crafted Bitcoin Wallet
+    default: true
