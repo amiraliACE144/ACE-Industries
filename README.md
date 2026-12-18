@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Gemini_Generated_Image_223bc7174db2cb99.jpeg" width="100%" alt="ACE Industries Banner">
+  <img src="ace-industries-banner.webp" width="100%" alt="ACE Industries Banner">
 </p>
 
 # ⚙️ ACE Industries
